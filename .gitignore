@@ -1,0 +1,22 @@
+# .NET / Visual Studio
+bin/
+obj/
+out/
+nupkg/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+.vscode/
+.idea/
+
+# Test results
+TestResults/
+coverage/
+*.trx
+*.coverage
+
+# OS
+.DS_Store
+Thumbs.db
